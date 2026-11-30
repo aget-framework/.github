@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.38.0-blue)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--11--28-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
+[![Release Date](https://img.shields.io/badge/planned-2026--11--30-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
 
 ---
 
