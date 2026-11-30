@@ -458,7 +458,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 **Planned publication**: 2026-11-28
 
-- From the previous release, v3.37.1, supervisors adopt the delivered wind-down (verified denominator, skipped-check count, pending-work Markdown) into canonical wind-down, and the migration kit recognizes an exact delivered version of a file before it classifies a member's lines. Supported routes: from v3.37.1, v3.37.0, and v3.36.0 (one hop).
+- Supervisors adopt the delivered wind-down (verified denominator, skipped-check count, pending-work Markdown) into canonical wind-down, and the migration kit recognizes an exact delivered version of a file before it classifies a member's lines. Supported upgrade routes are listed in the release notes.
 - The tag is cut only after a producer copy proof on real copies of the starting states passes, with negative controls and an outside review; each receiving supervisor proves the upgrade again at adoption. Fixes that proof found are in the release notes (`release-notes/v3.38.0.md`).
 
 ### v3.37.1 - Same-day release adoption
