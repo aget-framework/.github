@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.38.0-blue)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/released-2026--11--28-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
+[![Release Date](https://img.shields.io/badge/planned-2026--11--28-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
 
 ---
 
@@ -454,11 +454,12 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ## Release History
 
-### v3.38.0 (Current) - Delivered-version recognition and producer copy proof
+### v3.38.0 (Current) - Wind-down adoption and migration checks
 
-**Released**: 2026-11-28
+**Planned publication**: 2026-11-28
 
-- ⛔ UNCURATED-STUB-FAIL — replace with curated release bullets (SOP Phase 7.x). This token FAILS --check S9 by design: an uncurated section must never read green (L1212).
+- From the previous release, v3.37.1, supervisors adopt the delivered wind-down (verified denominator, skipped-check count, pending-work Markdown) into canonical wind-down, and the migration kit recognizes an exact delivered version of a file before it classifies a member's lines. Supported routes: from v3.37.1, v3.37.0, and v3.36.0 (one hop).
+- The tag is cut only after a producer copy proof on real copies of the starting states passes, with negative controls and an outside review; each receiving supervisor proves the upgrade again at adoption. Fixes that proof found are in the release notes (`release-notes/v3.38.0.md`).
 
 ### v3.37.1 - Same-day release adoption
 
