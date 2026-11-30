@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.38.0-blue)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--11--30-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
+[![Release Date](https://img.shields.io/badge/released-2026--11--30-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.38.0)
 
 ---
 
@@ -456,7 +456,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.38.0 (Current) - Wind-down adoption and migration checks
 
-**Planned publication**: 2026-11-30
+**Released**: 2026-11-30
 
 - Supervisors adopt the delivered wind-down (verified denominator, skipped-check count, pending-work Markdown) into canonical wind-down, and the migration kit recognizes an exact delivered version of a file before it classifies a member's lines. Supported upgrade routes are listed in the release notes.
 - The tag is cut only after a producer copy proof on real copies of the starting states passes, with negative controls and an outside review; each receiving supervisor proves the upgrade again at adoption. Fixes that proof found are listed in the release notes.
