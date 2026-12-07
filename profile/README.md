@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.39.0-blue)](https://github.com/aget-framework/aget/releases/tag/v3.39.0)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--12--07-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.39.0)
+[![Release Date](https://img.shields.io/badge/released-2026--12--07-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.39.0)
 
 ---
 
@@ -457,7 +457,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.39.0 (Current) - Local friction capture and ranked review
 
-**Planned publication**: 2026-12-07
+**Released**: 2026-12-07
 
 - Capture friction in the reporting Aget and carry its ID into triage. Repeating a decision counts the event once.
 - Supervisors can review ranked causes and see which members still have pending or unreadable records.
