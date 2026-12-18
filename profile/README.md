@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.39.1-blue)](https://github.com/aget-framework/aget/releases/tag/v3.39.1)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--12--18-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.39.1)
+[![Release Date](https://img.shields.io/badge/released-2026--12--18-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.39.1)
 
 ---
 
@@ -458,7 +458,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.39.1 (Current) - Four bug fixes
 
-**Planned publication**: 2026-12-18
+**Released**: 2026-12-18
 
 - A security scan no longer flags the friction review's git blob id call.
 - In a git repository, a retried friction capture repairs a missing recovery mark or is refused, and the hook reads one stable client event ID.
