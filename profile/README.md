@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.40.0-blue)](https://github.com/aget-framework/aget/releases/tag/v3.40.0)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--12--22-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.40.0)
+[![Release Date](https://img.shields.io/badge/released-2026--12--22-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.40.0)
 
 ---
 
@@ -459,7 +459,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.40.0 (Current) - Hardening
 
-**Planned publication**: 2026-12-22
+**Released**: 2026-12-22
 
 - An upgrade names the release's own tests that a member holds, and the member runs them.
 - The upgrade instructions show which security scan a member's own CI declares. They do not run it.
