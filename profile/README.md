@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.40.1-blue)](https://github.com/aget-framework/aget/releases/tag/v3.40.1)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--12--23-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.40.1)
+[![Release Date](https://img.shields.io/badge/released-2026--12--23-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.40.1)
 
 ---
 
@@ -460,7 +460,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.40.1 (Current) - Two fixes
 
-**Planned publication**: 2026-12-23
+**Released**: 2026-12-23
 
 - The supervisor and spec-engineer templates' README setup step shows the domain their own tests accept.
 - An upgrade no longer adds four files that the release does not list to a member that lacks them.
