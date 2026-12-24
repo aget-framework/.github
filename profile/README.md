@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.40.2-blue)](https://github.com/aget-framework/aget/releases/tag/v3.40.2)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--12--24-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.40.2)
+[![Release Date](https://img.shields.io/badge/released-2026--12--24-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.40.2)
 
 ---
 
@@ -461,7 +461,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.40.2 (Current) - Sign-off commits only the files you added
 
-**Planned publication**: 2026-12-24
+**Released**: 2026-12-24
 
 - In six templates, wind-down and sign-off commit only the files you added with `git add`. Before, both committed every file that Git does not ignore, a `.env` file included, and sign-off sent them.
 - Faults by which the clean-up, installer, organizer, migration and generator scripts lost a person's files are repaired. The release notes name the important cases that remain.
