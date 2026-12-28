@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.41.0-blue)](https://github.com/aget-framework/aget/releases/tag/v3.41.0)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--12--28-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.41.0)
+[![Release Date](https://img.shields.io/badge/released-2026--12--28-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.41.0)
 
 ---
 
@@ -462,7 +462,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.41.0 (Current) - One closing line with one meaning
 
-**Planned publication**: 2026-12-28
+**Released**: 2026-12-28
 
 - You can close a session with `/aget-close-session --time-box M --retro --observations`, and each option has one written meaning. An option the text does not know is named, not guessed.
 - The migration kit's launch plan no longer loses the names of files reached through another file.
