@@ -19,7 +19,7 @@ An AGET fleet is a self-built [Personal AGI System](https://www.gabormelli.com/R
 
 [![Version](https://img.shields.io/badge/version-3.41.1-blue)](https://github.com/aget-framework/aget/releases/tag/v3.41.1)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/aget-framework/aget/blob/main/LICENSE)
-[![Release Date](https://img.shields.io/badge/planned-2026--12--29-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.41.1)
+[![Release Date](https://img.shields.io/badge/released-2026--12--29-lightgrey)](https://github.com/aget-framework/aget/releases/tag/v3.41.1)
 
 ---
 
@@ -463,7 +463,7 @@ AGET's gated workflows and evolution tracking create an auditable trail of decis
 
 ### v3.41.1 (Current) - The next session names the work you left open
 
-**Planned publication**: 2026-12-29
+**Released**: 2026-12-29
 
 - Wind down now asks for each open step under `## Pending Work`, your own included, and wake-up shows them. After finishing a listed step, wind down again, or the next wake-up may still list it.
 - Wake-up lists your open goals from `governance/GOALS.md`.
